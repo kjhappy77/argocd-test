@@ -1,19 +1,19 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: argocd-web-deployment
+  name: jimmy-argocd-practice
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: nginx
+      app: jimmy-nginx
   template:
     metadata:
-      name: nginx
+      name: jimmy-nginx-template
       labels:
-        app: nginx
+        app: jimmy-nginx
     spec:
       containers:
-      - name: httd-container
-        image: 816040392320.dkr.ecr.ap-northeast-2.amazonaws.com/argocd-app:3
+      - name: nginx-container
+        image: 816040392320.dkr.ecr.ap-northeast-2.amazonaws.com/argocd-nginx:1
 
