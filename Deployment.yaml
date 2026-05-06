@@ -15,5 +15,5 @@ spec:
     spec:
       containers:
       - name: httd-container
-        image: 816040392320.dkr.ecr.ap-northeast-2.amazonaws.com/argocd-app:2
+        image: 816040392320.dkr.ecr.ap-northeast-2.amazonaws.com/argocd-app:3
 
